@@ -14,4 +14,3 @@ e = Employee()
 # print(e.salaryAfterIncrement)
 e.salaryAfterIncrement = 280.8
 print(e.increment)
-
